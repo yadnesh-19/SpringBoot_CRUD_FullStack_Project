@@ -1,0 +1,48 @@
+{
+  "info": {
+    "name": "Student CRUD API",
+    "description": "Requests for the Spring Boot Student CRUD project",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create student",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {"mode": "raw", "raw": "{\n  \"name\": \"Aarav Sharma\",\n  \"email\": \"aarav@example.com\",\n  \"age\": 21\n}", "options": {"raw": {"language": "json"}}},
+        "url": {"raw": "http://localhost:8080/api/students", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "students"]}
+      }
+    },
+    {
+      "name": "Get all students",
+      "request": {
+        "method": "GET",
+        "url": {"raw": "http://localhost:8080/api/students", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "students"]}
+      }
+    },
+    {
+      "name": "Get student by ID (change 1 if needed)",
+      "request": {
+        "method": "GET",
+        "url": {"raw": "http://localhost:8080/api/students/1", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "students", "1"]}
+      }
+    },
+    {
+      "name": "Update student (change 1 if needed)",
+      "request": {
+        "method": "PUT",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {"mode": "raw", "raw": "{\n  \"name\": \"Aarav Sharma Updated\",\n  \"email\": \"aarav.updated@example.com\",\n  \"age\": 22\n}", "options": {"raw": {"language": "json"}}},
+        "url": {"raw": "http://localhost:8080/api/students/1", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "students", "1"]}
+      }
+    },
+    {
+      "name": "Delete student (change 1 if needed)",
+      "request": {
+        "method": "DELETE",
+        "url": {"raw": "http://localhost:8080/api/students/1", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["api", "students", "1"]}
+      }
+    }
+  ]
+}
